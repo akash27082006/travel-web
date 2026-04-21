@@ -1,0 +1,272 @@
+body{
+    background-color:WHITE;
+}
+.nav1{
+    color:#fff;
+}
+.nav item{
+    margin-left: 100px;
+    /* color:aquamarine */
+}
+.navbar-nav{
+    
+    margin-left: 700px;
+    /* background-color: brown; */
+    /* color:white; */
+
+}
+.one{
+display:inline-block;
+    padding-top: 20px;
+    margin-left: 20px;
+}
+.whole{
+    display: flex;
+}
+.disp{
+    display:inline-block;
+}
+.container-fluid{
+    background-color: brown;
+    border-radius: 10px;
+
+}
+.collapse navbar-collapse{
+    color:white;
+}
+.navbar{
+    color:white;
+}
+.two{
+    padding-left: 100px;
+    padding-top: 85px;    
+}
+span{
+    color:rgb(139, 53, 21)
+}
+.p1{
+    padding-left: 100px;
+    padding-top: 50px;
+}
+.three{
+    /* padding-left: 100px; */
+    margin-left: 100px;
+    background-color: brown;
+    color:aliceblue
+}
+.img1{
+    padding:100px;
+}
+.explore{
+    height:150px;
+    padding-top: 20px;
+    width:800px;
+    background-color:rgb(240, 234, 234);
+    display:flex;
+    /* display: inline-block; */
+    align-items: center;
+    gap: 20px;
+    text-align: center;
+    /* margin-left: 20px; */
+    padding-left:40px ;
+}
+.button1{
+    color:white;
+    background-color: brown;
+    font-size: 14px;
+    cursor: pointer;
+    width:100px
+
+}
+
+.card22{
+    display:flex;
+    gap: 20px;
+    padding-left: 220px;
+}
+.card1{
+    text-align: center;
+    /* display:flex; */
+    gap: 20px;
+}
+.wholecard{
+    /* height:500px; */
+    /* width:1500px; */
+    background-color: aquamarine;
+
+
+
+}
+.section2{
+    text-align: center;
+}
+/* Container */
+.container {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 20px;
+  padding: 20px;
+}
+
+/* Card */
+.card {
+  width: 260px;
+  background: #fff;
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 6px 15px rgba(0,0,0,0.1);
+  transition: 0.3s;
+}
+
+.card:hover {
+  transform: translateY(-10px);
+}
+
+/* Image */
+.card img {
+  width: 100%;
+  height: 180px;
+  object-fit: cover;
+}
+
+/* Content */
+.card-body {
+  padding: 15px;
+  text-align: center;
+}
+
+.card-body h2 {
+  margin: 10px 0;
+}
+
+/* Rating */
+.rating {
+  color: #ff9800;
+  font-weight: bold;
+}
+
+/* Price */
+.price {
+  margin: 10px 0;
+  font-size: 18px;
+}
+
+.old {
+  text-decoration: line-through;
+  color: red;
+  margin-right: 8px;
+}
+
+/* Button */
+button {
+  background: #007bff;
+  color: white;
+  border: none;
+  padding: 10px;
+  width: 100%;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 14px;
+}
+
+button:hover {
+  background: #0056b3;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .container {
+    flex-direction: column;
+    align-items: center;
+  }
+}
+
+/* Destinations */
+.destinations {
+    padding: 40px;
+    text-align: center;
+}
+
+.cards {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.card {
+    background: white;
+    padding: 20px;
+    width: 200px;
+    border-radius: 10px;
+    box-shadow: 0 5px 10px rgba(0,0,0,0.1);
+}
+
+/* Testimonials */
+.testimonials {
+    background: #dff9fb;
+    padding: 40px;
+    text-align: center;
+}
+
+.testimonial-box {
+    margin: 15px auto;
+    max-width: 400px;
+}
+
+/* Blogs */
+.blogs {
+    padding: 40px;
+    text-align: center;
+}
+
+.blog-cards {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.blog {
+    background: white;
+    padding: 20px;
+    width: 250px;
+    border-radius: 10px;
+}
+
+/* Newsletter */
+.newsletter {
+    text-align: center;
+    padding: 40px;
+    background: #0a3d62;
+    color: white;
+}
+
+.newsletter input {
+    padding: 10px;
+    width: 200px;
+    margin-top: 10px;
+}
+
+.newsletter button {
+    padding: 10px;
+    background: orange;
+    border: none;
+}
+
+/* Footer */
+footer {
+    text-align: center;
+    padding: 15px;
+    background: #222;
+    color: white;
+}
+
+/* Responsive */
+@media(max-width: 768px) {
+    .cards, .blog-cards {
+        flex-direction: column;
+        align-items: center;
+    }
+}
